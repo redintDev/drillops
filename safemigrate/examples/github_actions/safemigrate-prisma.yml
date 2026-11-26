@@ -1,0 +1,33 @@
+# SafeMigrate GitHub Actions Recipe: Prisma Migrations
+# Directly audits Prisma SQL migration files (migration.sql) for table locks and lock queues.
+# Documentation: https://redintdev.github.io/drillops/safemigrate/
+
+name: "SafeMigrate — Prisma Lock Audit"
+
+on:
+  pull_request:
+    paths:
+      - "prisma/migrations/**/migration.sql"
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  audit-prisma-sql:
+    name: "Audit Prisma Migration DDL"
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Run SafeMigrate Action
+        uses: redintDev/drillops/safemigrate@main
+        with:
+          path: "prisma/migrations"
+          dialect: "postgresql"
+          strict: "false"
+          publish-summary: "true"
+          suggest-fixes: "true"

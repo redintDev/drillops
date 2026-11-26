@@ -77,3 +77,17 @@ jobs:
           dialect: ${{ matrix.dialect }}
           suggest-fixes: "true"
 ```
+
+---
+
+## ORM-Specific CI Recipes
+
+We provide turnkey recipes for common ORM and migration toolchains:
+
+1. **Alembic / SQLAlchemy (`safemigrate-alembic.yml`)**:
+   Runs `alembic upgrade head --sql` in offline mode and verifies the resulting DDL before deployment.
+2. **Django (`safemigrate-django.yml`)**:
+   Runs `python manage.py sqlmigrate` across modified migration files in the pull request.
+3. **Prisma (`safemigrate-prisma.yml`)**:
+   Audits `prisma/migrations/**/migration.sql` directly on every pull request.
+
