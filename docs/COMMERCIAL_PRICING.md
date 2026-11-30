@@ -49,8 +49,11 @@ DrillOps Pro and Enterprise tiers utilize **offline asymmetric cryptographic sig
 
 ## 3. Commercial Ordering & Fulfillment
 
-Commercial licenses are fulfilled directly with electronic invoicing and remittance via email (`abdellatifaamrani4@gmail.com`).
+Self-serve annual licenses are available immediately via Gumroad checkout (no auto-renewal):
 
-- **Fulfillment**: Manual fulfillment via maintainer email. Upon confirmed invoice settlement, an official, cryptographically signed `DRILLOPS-V2` token matching your organization and seat count is generated and delivered via email (typically within 1 business day) along with onboarding documentation.
-- **Self-Service Checkout**: Automated self-service gateway integration (Stripe / LemonSqueezy) is currently planned on the product roadmap; all present transactions are processed via standard compliant commercial invoicing.
-- **Enterprise Procurement**: Custom vendor security questionnaires, ACH/wire remittance, and custom Master Service Agreements (MSAs) can be reviewed and coordinated manually on request for Enterprise tier orders.
+- **DrillOps Pro ($79/year, up to 10 targets)**: [Purchase via Gumroad →](https://redint7.gumroad.com/l/drillops-pro)
+- **DrillOps Enterprise ($199/year, unlimited targets)**: [Purchase via Gumroad →](https://redint7.gumroad.com/l/drillops-enterprise)
+
+### License Delivery & Support
+- **Fulfillment**: After checkout confirmation, your signed `DRILLOPS-V2` Ed25519 annual license key (valid 1 year from issuance, no automatic recurring charges) and activation guide are delivered to your purchase email within 24 hours.
+- **Enterprise Procurement**: Custom vendor security questionnaires or custom invoice coordination can be initiated via [GitHub Issues](https://github.com/redintDev/drillops/issues) using the commercial inquiry template.
