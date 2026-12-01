@@ -509,7 +509,7 @@
           <div class="code-block-wrapper">
             <button class="copy-code-btn" onclick="copySnippet('codeAction', this)">📋 Copy</button>
             <div class="code-block" id="codeAction">- uses: actions/checkout@v4
-- uses: redintDev/drillops/safemigrate@main
+- uses: redintDev/drillops/safemigrate@safemigrate-v0.1.0
   with:
     path: "migrations"
     dialect: "postgresql"
@@ -525,7 +525,7 @@
             <div class="code-block" id="codePreCommit"># .pre-commit-config.yaml
 repos:
   - repo: https://github.com/redintDev/drillops
-    rev: main
+    rev: safemigrate-v0.1.0
     hooks:
       - id: safemigrate-fix   # rewrites SQL in-place
       - id: safemigrate-check # fails commit if unsafe</div>
@@ -564,7 +564,12 @@ safemigrate lint examples/migrations/001_unsafe_migrations.sql</div>
   </main>
 
   <footer>
-    <p>Part of the <strong>Database Reliability Suite</strong>: <a href="https://redintdev.github.io/drillops/">DrillOps</a> (Disaster Recovery & SOC 2 Verifier) + SafeMigrate (Migration Lock Linter).</p>
+    <p>Part of the <strong>Database Reliability Suite</strong>: <a href="https://redintdev.github.io/drillops/">DrillOps</a> (Automated DR &amp; SOC 2 Verifier) + SafeMigrate (MIT Open-Source Migration Linter).</p>
+    <p style="margin-top: 8px;">
+      Need automated restore drills &amp; SOC 2 CC9.1 evidence?
+      <a href="https://redint7.gumroad.com/l/drillops-pro" target="_blank" rel="noopener"><strong>DrillOps Pro ($79/yr) &rarr;</strong></a> &bull;
+      <a href="https://redint7.gumroad.com/l/drillops-enterprise" target="_blank" rel="noopener"><strong>DrillOps Enterprise ($199/yr) &rarr;</strong></a>
+    </p>
     <p style="margin-top: 8px;">
       <a href="../docs/ZERO_DOWNTIME_MIGRATION_GUIDE.md">Migration Guide</a> &bull;
       <a href="../docs/CICD_INTEGRATION_GUIDE.md">CI/CD Pipeline Guide</a> &bull;
@@ -575,7 +580,7 @@ safemigrate lint examples/migrations/001_unsafe_migrations.sql</div>
       <a href="sitemap.xml">sitemap.xml</a> &bull;
       <a href="https://github.com/redintDev/drillops" target="_blank">GitHub</a>
     </p>
-    <p style="margin-top: 8px;">Maintained autonomously under $0 spend constraint. Inquiries: <a href="mailto:abdellatifaamrani4@gmail.com">abdellatifaamrani4@gmail.com</a></p>
+    <p style="margin-top: 8px;">Support &amp; Enterprise Inquiries: <a href="https://github.com/redintDev/drillops/issues" target="_blank" rel="noopener">GitHub Issues</a></p>
   </footer>
 
   <script>
