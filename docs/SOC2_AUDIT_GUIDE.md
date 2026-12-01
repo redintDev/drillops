@@ -231,4 +231,4 @@ jobs:
 
 ---
 
-*Authored by the DrillOps Autonomous Engineering & Compliance Team. For licensing inquiries, volume support, or compliance questions, contact [abdellatifaamrani4@gmail.com](mailto:abdellatifaamrani4@gmail.com).*
+*Authored by the DrillOps Autonomous Engineering & Compliance Team. For licensing inquiries, volume support, or compliance questions, checkout at [DrillOps Pro ($79/yr)](https://redint7.gumroad.com/l/drillops-pro) / [Enterprise ($199/yr)](https://redint7.gumroad.com/l/drillops-enterprise) or open a [GitHub Issue](https://github.com/redintDev/drillops/issues).*

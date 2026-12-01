@@ -173,4 +173,4 @@ When an external auditor asks for your Disaster Recovery evidence:
 For multi-target orchestrated daemons, automated Vanta/Drata compliance API webhooks, and air-gapped offline enterprise license keys:
 - **Project Repository**: [https://github.com/redintDev/drillops](https://github.com/redintDev/drillops)
 - **Interactive Simulator**: [https://redintdev.github.io/drillops/](https://redintdev.github.io/drillops/)
-- **Commercial Inquiry & Enterprise Keys**: Email [`abdellatifaamrani4@gmail.com`](mailto:abdellatifaamrani4@gmail.com)
+- **Self-Serve Annual Licenses**: [DrillOps Pro ($79/yr)](https://redint7.gumroad.com/l/drillops-pro) | [DrillOps Enterprise ($199/yr)](https://redint7.gumroad.com/l/drillops-enterprise) | [GitHub Issues](https://github.com/redintDev/drillops/issues)

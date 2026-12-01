@@ -212,7 +212,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: redintDev/safemigrate@v0.1
+      - uses: redintDev/drillops/safemigrate@safemigrate-v0.1.0
         with:
           path: "migrations"
           suggest-fixes: "true"
@@ -221,8 +221,8 @@ jobs:
 ### 4. Git Pre-Commit Hook
 ```yaml
 repos:
-  - repo: https://github.com/redintDev/safemigrate
-    rev: v0.1.0
+  - repo: https://github.com/redintDev/drillops
+    rev: safemigrate-v0.1.0
     hooks:
       - id: safemigrate-fix
 ```
