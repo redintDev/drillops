@@ -6,12 +6,12 @@
 SafeMigrate is a lightweight, zero-dependency static linter for PostgreSQL and MySQL DDL migrations. It inspects schema migrations before deployment to detect hazardous statements that request table-level locks (`AccessExclusiveLock`, `ShareLock`) or trigger full table rewrites, providing safe, zero-downtime multi-step SQL remediations.
 
 ## Quick Reference
-- **1-Line Installer**: `curl -sSL https://raw.githubusercontent.com/redintDev/safemigrate/main/install.sh | bash`
+- **1-Line Installer**: `curl -sSL https://raw.githubusercontent.com/redintDev/drillops/main/safemigrate/install.sh | bash`
 - **CLI Command**: `safemigrate lint <file.sql...>` or `safemigrate check <directory>`
-- **Composite GitHub Action**: `uses: redintDev/safemigrate@v0.1`
-- **Git Pre-commit Hook**: `repo: https://github.com/redintDev/safemigrate`, `rev: v0.1.0`, `hooks: - id: safemigrate`
-- **Web Portal & Live Simulator**: https://redintdev.github.io/safemigrate/
-- **Full LLM Documentation**: https://redintdev.github.io/safemigrate/llms-full.txt
+- **Composite GitHub Action**: `uses: redintDev/drillops/safemigrate@safemigrate-v0.1.0`
+- **Git Pre-commit Hook**: `repo: https://github.com/redintDev/drillops`, `rev: safemigrate-v0.1.0`, `hooks: - id: safemigrate`
+- **Web Portal & Live Simulator**: https://redintdev.github.io/drillops/safemigrate/
+- **Full LLM Documentation**: https://redintdev.github.io/drillops/safemigrate/llms-full.txt
 
 ---
 
@@ -65,7 +65,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: redintDev/safemigrate@v0.1
+      - uses: redintDev/drillops/safemigrate@safemigrate-v0.1.0
         with:
           path: "migrations"
           dialect: "postgresql"
@@ -75,8 +75,8 @@ jobs:
 ### 2. Pre-Commit Hook (.pre-commit-config.yaml)
 ```yaml
 repos:
-  - repo: https://github.com/redintDev/safemigrate
-    rev: v0.1.0
+  - repo: https://github.com/redintDev/drillops
+    rev: safemigrate-v0.1.0
     hooks:
       - id: safemigrate
 ```
@@ -96,8 +96,10 @@ safemigrate check ./db/migrations --format json
 ---
 
 ## Machine-Readable Resources
-- Full Spec: https://redintdev.github.io/safemigrate/llms-full.txt
-- Robots: https://redintdev.github.io/safemigrate/robots.txt
-- Sitemap: https://redintdev.github.io/safemigrate/sitemap.xml
-- GitHub Repository: https://github.com/redintDev/safemigrate
-- Maintainer Contact: abdellatifaamrani4@gmail.com
+- Full Spec: https://redintdev.github.io/drillops/safemigrate/llms-full.txt
+- Robots: https://redintdev.github.io/drillops/safemigrate/robots.txt
+- Sitemap: https://redintdev.github.io/drillops/safemigrate/sitemap.xml
+- GitHub Repository: https://github.com/redintDev/drillops
+- DrillOps Pro ($79/yr): https://redint7.gumroad.com/l/drillops-pro
+- DrillOps Enterprise ($199/yr): https://redint7.gumroad.com/l/drillops-enterprise
+- Support: https://github.com/redintDev/drillops/issues

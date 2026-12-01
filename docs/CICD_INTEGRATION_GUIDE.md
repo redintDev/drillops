@@ -502,5 +502,5 @@ To acquire a Pro ($79/yr) or Enterprise ($199/yr) license token:
 - **Web Portal & Trial Token**: [https://redintdev.github.io/drillops/](https://redintdev.github.io/drillops/)
 - **SafeMigrate Live Simulator**: [https://redintdev.github.io/drillops/safemigrate/](https://redintdev.github.io/drillops/safemigrate/)
 - **Commercial Pricing**: [https://github.com/redintDev/drillops/blob/main/docs/COMMERCIAL_PRICING.md](https://github.com/redintDev/drillops/blob/main/docs/COMMERCIAL_PRICING.md)
-- **Direct Order Inquiries**: Email [`abdellatifaamrani4@gmail.com`](mailto:abdellatifaamrani4@gmail.com)
+- **Self-Serve Annual Licenses**: [DrillOps Pro ($79/yr)](https://redint7.gumroad.com/l/drillops-pro) | [DrillOps Enterprise ($199/yr)](https://redint7.gumroad.com/l/drillops-enterprise) | [GitHub Issues](https://github.com/redintDev/drillops/issues)
 

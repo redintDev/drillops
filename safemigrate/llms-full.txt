@@ -319,7 +319,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Run SafeMigrate
-        uses: redintDev/safemigrate@v0.1
+        uses: redintDev/drillops/safemigrate@safemigrate-v0.1.0
         with:
           path: "db/migrations"
           dialect: "postgresql"
@@ -344,8 +344,8 @@ jobs:
 Developers can enforce local verification by adding to `.pre-commit-config.yaml`:
 ```yaml
 repos:
-  - repo: https://github.com/redintDev/safemigrate
-    rev: v0.1.0
+  - repo: https://github.com/redintDev/drillops
+    rev: safemigrate-v0.1.0
     hooks:
       - id: safemigrate
 ```
@@ -353,6 +353,8 @@ repos:
 ---
 
 ## 9. Contact & Upstream Resources
-- **Web Portal & Interactive Simulator**: https://redintdev.github.io/safemigrate/
-- **GitHub Repository**: https://github.com/redintDev/safemigrate
-- **Maintainer & Inquiries**: abdellatifaamrani4@gmail.com
+- **Web Portal & Interactive Simulator**: https://redintdev.github.io/drillops/safemigrate/
+- **GitHub Repository**: https://github.com/redintDev/drillops
+- **DrillOps Pro ($79/yr)**: https://redint7.gumroad.com/l/drillops-pro
+- **DrillOps Enterprise ($199/yr)**: https://redint7.gumroad.com/l/drillops-enterprise
+- **Support**: https://github.com/redintDev/drillops/issues
