@@ -3,7 +3,7 @@
 > **Zero-Downtime Database Migration Linter & Safety Auditor**  
 > Protect your production databases from lock queuing, table rewrites, and self-inflicted downtime in CI/CD pull requests.
 
-[![Tests](https://img.shields.io/badge/tests-54%20passed-brightgreen.svg)]()
+[![Tests](https://img.shields.io/badge/tests-90%20passed-brightgreen.svg)]()
 [![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg)]()
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)]()
 
@@ -50,18 +50,35 @@ When these run under active production traffic:
 ### 1. Installation
 ```bash
 # Turnkey 1-command installer
-curl -sSL https://raw.githubusercontent.com/redintDev/safemigrate/main/install.sh | bash
+curl -sSL https://raw.githubusercontent.com/redintDev/drillops/main/safemigrate/install.sh | bash
 
 # Or via pip
-pip install -e /workspace/projects/safemigrate
+pip install "git+https://github.com/redintDev/drillops.git#subdirectory=safemigrate"
 ```
 
-### 2. Lint a Migration File
+### 2. View Safety Rule Catalog
+```bash
+# Inspect all 11 built-in safety rules in formatted table
+safemigrate rules
+
+# Filter by dialect
+safemigrate rules --dialect postgresql
+safemigrate rules --dialect mysql
+
+# Export rule schema to JSON
+safemigrate rules --format json
+```
+
+### 3. Lint a Migration File
 ```bash
 safemigrate lint migrations/004_add_user_index.sql
+
+# Test against built-in turnkey migration examples
+safemigrate lint examples/migrations/001_unsafe_migrations.sql
+safemigrate lint examples/migrations/001_safe_migrations.sql
 ```
 
-### 3. Automatically Rewrite Dangerous Migrations (Auto-Fixer)
+### 4. Automatically Rewrite Dangerous Migrations (Auto-Fixer)
 ```bash
 # Preview safe zero-downtime rewrite to stdout
 safemigrate fix migrations/004_unsafe_migration.sql
@@ -79,7 +96,7 @@ safemigrate fix migrations/ -i
 safemigrate fix migrations/004_unsafe_migration.sql -o migrations/004_safe.sql
 ```
 
-### 4. Scan Entire Migrations Directory
+### 5. Scan Entire Migrations Directory
 ```bash
 safemigrate check ./migrations/
 ```
@@ -93,7 +110,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: redintDev/safemigrate@v0.1
+      - uses: redintDev/drillops/safemigrate@safemigrate-v0.1.0
         with:
           path: "migrations"
           dialect: "postgresql"
@@ -104,8 +121,8 @@ jobs:
 ### 6. Git Pre-Commit Hook (.pre-commit-config.yaml)
 ```yaml
 repos:
-  - repo: https://github.com/redintDev/safemigrate
-    rev: v0.1.0
+  - repo: https://github.com/redintDev/drillops
+    rev: safemigrate-v0.1.0
     hooks:
       # Option 1: Automatically rewrite staged migrations in-place on git commit
       - id: safemigrate-fix
