@@ -50,10 +50,10 @@ When these run under active production traffic:
 ### 1. Installation
 ```bash
 # Turnkey 1-command installer
-curl -sSL https://raw.githubusercontent.com/redintDev/safemigrate/main/install.sh | bash
+curl -sSL https://raw.githubusercontent.com/redintDev/drillops/main/safemigrate/install.sh | bash
 
 # Or via pip
-pip install -e /workspace/projects/safemigrate
+pip install "git+https://github.com/redintDev/drillops.git#subdirectory=safemigrate"
 ```
 
 ### 2. View Safety Rule Catalog
@@ -110,7 +110,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: redintDev/safemigrate@v0.1
+      - uses: redintDev/drillops/safemigrate@safemigrate-v0.1.0
         with:
           path: "migrations"
           dialect: "postgresql"
@@ -121,8 +121,8 @@ jobs:
 ### 6. Git Pre-Commit Hook (.pre-commit-config.yaml)
 ```yaml
 repos:
-  - repo: https://github.com/redintDev/safemigrate
-    rev: v0.1.0
+  - repo: https://github.com/redintDev/drillops
+    rev: safemigrate-v0.1.0
     hooks:
       # Option 1: Automatically rewrite staged migrations in-place on git commit
       - id: safemigrate-fix

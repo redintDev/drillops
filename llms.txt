@@ -27,7 +27,8 @@ DrillOps is an autonomous database disaster recovery verification engine. It pro
 - [Composite GitHub Action](https://github.com/redintDev/drillops/blob/main/action.yml): Drop-in CI/CD disaster recovery verification step.
 - [Crawler Directives (robots.txt)](https://redintdev.github.io/drillops/robots.txt): Official crawler permissions and sitemap pointer.
 - [Sitemap (sitemap.xml)](https://redintdev.github.io/drillops/sitemap.xml): Machine-readable index of canonical pages and runbooks.
-- [Commercial License & Ordering](mailto:abdellatifaamrani4@gmail.com): Direct remittance contact for Pro ($79/yr) and Enterprise ($199/yr) licenses.
+- [Commercial Checkout — Pro ($79/yr)](https://redint7.gumroad.com/l/drillops-pro): Direct self-serve Gumroad checkout for DrillOps Pro (up to 10 targets, SOC 2 pack, continuous daemon).
+- [Commercial Checkout — Enterprise ($199/yr)](https://redint7.gumroad.com/l/drillops-enterprise): Direct self-serve Gumroad checkout for DrillOps Enterprise (unlimited targets, white-label dossiers, priority support).
 
 ## Core Capabilities
 - Ephemeral database sandboxing for PostgreSQL 16, MySQL 8.0, MariaDB, and SQLite.
