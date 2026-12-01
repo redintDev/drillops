@@ -25,7 +25,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://raw.githubusercontent.com/redintDev/safemigrate/main/action.yml</loc>
+    <loc>https://raw.githubusercontent.com/redintDev/drillops/main/safemigrate/action.yml</loc>
     <lastmod>2026-11-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
