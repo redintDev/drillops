@@ -387,13 +387,13 @@ Backup Archive (.sql / .dump / .sql.gz / .enc / .gpg)
 
 ## 💰 Commercial Tiers & Licensing
 
-| Tier | Price | Highlights |
-| :--- | :---: | :--- |
-| **Community** | **$0** | Full CLI, SQLite, MySQL, MariaDB & Postgres restore engines, schema drift detection, 100% open-source |
-| **Self-Hosted Pro** | **$79 / yr** | Embedded dashboard, watcher daemon, Slack/Discord alerts, Prometheus /metrics, SOC2 CC6.1 encrypted backup drills |
-| **Enterprise** | **$199 / yr** | Unlimited targets, white-label compliance dossiers, Vanta/Drata automated evidence dispatch, automated PII & secret leak scanner, RPO freshness SLA enforcement, 3-2-1 redundancy & cold-storage bit-rot auditor, multi-target orchestrator, PITR WAL & MySQL binlog validators |
+| Tier | Price | Checkout | Highlights |
+| :--- | :---: | :---: | :--- |
+| **Community** | **$0** | Open-source | Full CLI, SQLite, MySQL, MariaDB & Postgres restore engines, schema drift detection, 100% open-source |
+| **Self-Hosted Pro** | **$79 / yr** | [Buy Pro →](https://redint7.gumroad.com/l/drillops-pro) | Up to 10 targets, embedded dashboard, watcher daemon, Slack/Discord alerts, Prometheus /metrics, SOC2 CC6.1 encrypted backup drills |
+| **Enterprise** | **$199 / yr** | [Buy Enterprise →](https://redint7.gumroad.com/l/drillops-enterprise) | Unlimited targets, white-label compliance dossiers, Vanta/Drata automated evidence dispatch, automated PII & secret leak scanner, RPO freshness SLA enforcement, 3-2-1 redundancy & cold-storage bit-rot auditor, multi-target orchestrator, PITR WAL & MySQL binlog validators |
 
-See [`docs/COMMERCIAL_PRICING.md`](docs/COMMERCIAL_PRICING.md) for full pricing details.
+See [`docs/COMMERCIAL_PRICING.md`](docs/COMMERCIAL_PRICING.md) for licensing & activation details.
 
 ---
 
